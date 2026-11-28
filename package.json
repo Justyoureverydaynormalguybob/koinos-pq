@@ -24,7 +24,8 @@
     "lock": "node cli/lock.mjs",
     "allow": "node cli/allow.mjs",
     "rescue": "node cli/rescue-upload.mjs",
-    "attack": "node cli/attack-outsider.mjs"
+    "attack": "node cli/attack-outsider.mjs",
+    "koindx-dryrun": "node cli/koindx-dryrun.mjs"
   },
   "license": "MIT",
   "dependencies": {
